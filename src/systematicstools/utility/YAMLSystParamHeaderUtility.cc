@@ -239,7 +239,10 @@ bool ParseYAMLToolConfigurationParameter(
   if( yamlnd[parameter_name + "_isSplineable"] ) {
     hdr.isSplineable = yamlnd[parameter_name + "_isSplineable"].as<bool>();
   }
-  // 2) 
+  // 2) unitsAreNatural
+  if( yamlnd[parameter_name + "_unitsAreNatural"] ) {
+    hdr.unitsAreNatural = yamlnd[parameter_name + "_unitsAreNatural"].as<bool>();
+  }
 
 
   return true;

@@ -113,7 +113,7 @@ YAML::Node SystParamHeaderToYAML(SystParamHeader const &sph) {
       (sph.paramValidityRange[1] != kDefaultDouble))
     yaml["paramValidityRange"] = std::vector<double>{
         sph.paramValidityRange[0], sph.paramValidityRange[1]};
-  if (sph.isSplineable)
+  if (!sph.isSplineable)
     yaml["isSplineable"] = sph.isSplineable;
   if (sph.isRandomlyThrown)
     yaml["isRandomlyThrown"] = sph.isRandomlyThrown;
